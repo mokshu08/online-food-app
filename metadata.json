@@ -1,0 +1,6 @@
+{
+  "name": "Online Food App",
+  "description": "An interactive online food ordering and management application with an integrated, production-ready .NET Web API codebase explorer for VS Code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
